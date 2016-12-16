@@ -1,1 +1,3 @@
-Welcome to the Python wiki!
+Machine Learning
+
+1 Regression
